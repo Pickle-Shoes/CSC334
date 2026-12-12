@@ -1,0 +1,40 @@
+body{
+    margin: 0px;
+    background-color:ivory;
+}
+
+.title{
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    align-content: center;
+    text-decoration-line:overline;
+    text-decoration-style: double;
+    text-decoration-color:brown;
+    color:darkolivegreen;
+    width: 100%;
+    border: 1px black solid;
+    font-size: x-large;
+}
+
+.title h1{
+    justify-self: center;
+}
+
+.nav_bar{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    list-style: none;
+    border: 1px black solid;
+    font-size: larger;
+    margin: 0;
+    padding: 0;
+}
+
+.nav_bar li{
+    justify-self: center;
+}
+
+.nav_bar li a{
+    text-decoration: none;
+}
