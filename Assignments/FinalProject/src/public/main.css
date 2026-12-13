@@ -38,3 +38,11 @@ body{
 .nav_bar li a{
     text-decoration: none;
 }
+
+.main-content{  
+    justify-items: center;
+    text-align: center;
+    font-size: large;
+    padding-left: 10%;
+    padding-right: 10%;
+}

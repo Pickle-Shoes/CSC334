@@ -4,7 +4,7 @@
     <head>
         <link rel="stylesheet" type="text/css" href="sidepage.css">
         <script src="public.js" defer></script>
-        <title>Final Project</title>
+        <title>Projects</title>
     </head>
     <body>
         <div class="title">
@@ -25,5 +25,29 @@
             </ul>
         </div>
         <!-- rest of main page here -->
-    </body>
+        <div class="main-content">
+            <h1>Personal projects throughout student career</h1>
+            <h3>I use the top form to add projects I have done to a database, which I will likely change out later so that not just anyone can add to it. Only I want to be able to add to id.
+            </h3>
+            <h3>Here is a list of my projects that I have created. You can view them from the database using the second form. I would like to make this a drop down so that you can select from all projects and just view the one you want with its associated description.
+            </h3>
+        </div>
+        <div>
+            <form novalidate class="project">
+                <label for="Title">Project Title:</label>
+                <input type="text" name="Title" id="Title">
+                <label for="Description">Description:</label>
+                <!-- <input type="text" name="Description" id="Description"> -->
+                <textarea name="Description" id="Description" rows="5"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div> 
+        <div>
+            <form novalidate class="retrieve">
+                <label for="Retrieve">Project Number:</label>
+                <input type="text" name="Retrieve" id="Retrieve">
+                <button type="submit">Retrieve</button>
+            </form>
+        </div>
+        </body>
 </html>

@@ -39,3 +39,41 @@ body{
 .nav_bar li a{
     text-decoration: none;
 }
+
+.main-content{
+    justify-items: center;
+    text-align: center;
+    font-size: large;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.project,
+.retrieve{
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 350px;
+    padding: 5px;
+    margin: 10px;
+}
+
+.project input,
+.retrieve input{
+    width: 350px;
+}
+
+.project button,
+.retrieve button{
+    margin-top: 10px;
+    width: 100%;
+}
+
+#Description{
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 60px;
+    resize: vertical;
+    overflow-wrap: break-word;
+}
