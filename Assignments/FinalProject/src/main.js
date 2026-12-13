@@ -79,6 +79,33 @@ app.post("/api/projects", (req, res) =>{
     }
 })
 
+app.delete("/api/projects/:id", (req, res) => {
+    const id = parseInt(req.params.id)
 
+    if(isNaN(id)){
+        res.sendStatus(400);
+        return;
+    }
+
+    try{
+        const data = db.prepare("DELETE FROM projects WHERE id = ?")
+            .run(id)
+
+        if(!data){
+            res.sendStatus(200);
+        }else{
+            res.send(data);
+        }
+    }
+    catch(err){
+        console.log(err)
+    
+        if(err.code == "SQLITE_ERROR"){
+            res.status(400).send("Resource does not exist") //tring to delete user that does not exist
+        }else{
+            res.sendStatus(500)
+        }
+    }
+})
 
 app.listen(3000)
