@@ -2,15 +2,16 @@
 
 <html>
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" type="text/css" href="sidepage.css">
-        <script src="public.js" defer></script>
+        <script src="projects.js" defer></script>
         <title>Projects</title>
     </head>
     <body>
         <div class="title">
             <h1>Projects</h1>
         </div>
-        <div>
+        <nav>
             <!-- put links to other pages here -->
             <ul class="nav_bar"> 
                 <li>
@@ -23,7 +24,7 @@
                     <a href="personallinks.html">Personal Links</a>
                 </li>
             </ul>
-        </div>
+        </nav>
         <!-- rest of main page here -->
         <div class="main-content">
             <h1>Personal projects throughout student career</h1>
@@ -33,21 +34,24 @@
             </h3>
         </div>
         <div>
-            <form novalidate class="project">
-                <label for="Title">Project Title:</label>
-                <input type="text" name="Title" id="Title">
-                <label for="Description">Description:</label>
+            <form novalidate id="createProjectForm" class="project">
+                <label for="project_title">Project Title:</label>
+                <input type="text" name="project_title" id="Title">
+                <label for="project_description">Description:</label>
                 <!-- <input type="text" name="Description" id="Description"> -->
-                <textarea name="Description" id="Description" rows="5"></textarea>
+                <textarea name="project_description" id="Description" rows="5"></textarea>
                 <button type="submit">Submit</button>
             </form>
         </div> 
         <div>
-            <form novalidate class="retrieve">
-                <label for="Retrieve">Project Number:</label>
-                <input type="text" name="Retrieve" id="Retrieve">
+            <form novalidate id="retrieveProjectForm" class="retrieve">
+                <label for="retrieve">Project Number:</label>
+                <input type="text" name="retrieve" id="retrieve">
                 <button type="submit">Retrieve</button>
             </form>
+        </div>
+        <div id="projects-list">
+            <!-- projects will be displayed here -->
         </div>
         </body>
 </html>

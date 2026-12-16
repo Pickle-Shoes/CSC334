@@ -77,3 +77,36 @@ body{
     resize: vertical;
     overflow-wrap: break-word;
 }
+
+.projectCard{
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 350px;
+    padding: 5px;
+    margin: 10px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .title {
+        font-size: large;
+    }
+
+    .nav_bar {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .main-content {
+        width: 94%;
+        font-size: medium;
+    }
+
+    .project,
+    .retrieve,
+    #projects-list {
+        width: 94%;
+    }
+}

@@ -1,7 +1,7 @@
 CREATE TABLE IF NOT EXISTS projects(
     id integer PRIMARY KEY,
-    project_title text UNIQUE  
-    project_description text NOT NULL,
+    project_title text UNIQUE,  
+    project_description text NOT NULL
 );
 
 

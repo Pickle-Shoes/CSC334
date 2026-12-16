@@ -56,7 +56,7 @@ app.post("/api/projects", (req, res) =>{
         const data = db.prepare("INSERT INTO projects (project_title, project_description) VALUES ($project_title, $project_description)")
         .run({
             project_title: req.body.project_title,
-            project_descritpion: req.body.project_descritpion
+            project_description: req.body.project_description
         })
         
         const project = db.prepare("SELECT * FROM projects WHERE id = ?")
@@ -77,6 +77,7 @@ app.post("/api/projects", (req, res) =>{
             res.sendStatus(500)
         }
     }
+
 })
 
 app.delete("/api/projects/:id", (req, res) => {
@@ -101,11 +102,12 @@ app.delete("/api/projects/:id", (req, res) => {
         console.log(err)
     
         if(err.code == "SQLITE_ERROR"){
-            res.status(400).send("Resource does not exist") //tring to delete user that does not exist
+            res.status(400).send("Resource does not exist") //tring to delete project that does not exist
         }else{
             res.sendStatus(500)
         }
     }
+
 })
 
 app.listen(3000)

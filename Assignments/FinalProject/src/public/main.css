@@ -43,6 +43,24 @@ body{
     justify-items: center;
     text-align: center;
     font-size: large;
+    border: 2px solid black;
     padding-left: 10%;
     padding-right: 10%;
 }
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .title {
+        font-size: large;
+    }
+
+    .nav_bar {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .main-content {
+        width: 94%;
+        font-size: medium;
+    }
+}   
